@@ -7,6 +7,7 @@ import LoginPage from './pages/auth/LoginPage'
 import DashboardPage from './pages/dashboard/DashboardPage'
 import PainelCoordenacao from './pages/coordenacao/PainelCoordenacao'
 import DisciplinaCoordenacao from './pages/coordenacao/DisciplinaCoordenacao'
+import IndicadoresCoordenacao from './pages/coordenacao/IndicadoresCoordenacao'
 import PainelDocente from './pages/docente/PainelDocente'
 import TrabalhosPage from './pages/grupos/TrabalhosPage'
 import NovoTrabalhoPage from './pages/grupos/NovoTrabalhoPage'
@@ -93,6 +94,7 @@ function App() {
                 path="/coordenacao/disciplina/:id"
                 element={<DisciplinaCoordenacao />}
               />
+              <Route path="/coordenacao/indicadores" element={<IndicadoresCoordenacao />} />
 
               {/* A rota de criação vem antes da que tem parâmetro, senão
                   "nova-oportunidade" seria lido como identificador. */}

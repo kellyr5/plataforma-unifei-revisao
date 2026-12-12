@@ -1,6 +1,8 @@
 from django.urls import path
 from rest_framework.routers import DefaultRouter
 
+from forum.api.indicadores import IndicadoresCoordenacaoView
+
 from forum.api.views import (
     CursoViewSet,
     DisciplinaViewSet,
@@ -33,6 +35,11 @@ urlpatterns = [
         'painel-coordenacao/',
         PainelCoordenacaoView.as_view(),
         name='painel-coordenacao',
+    ),
+    path(
+        'indicadores-coordenacao/',
+        IndicadoresCoordenacaoView.as_view(),
+        name='indicadores-coordenacao',
     ),
 ]
 

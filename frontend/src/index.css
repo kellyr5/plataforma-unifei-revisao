@@ -52,6 +52,8 @@
 
   /* Único vermelho da interface, reservado a ação destrutiva confirmada. */
   --accent-red: #C8102E;
+  /* Variação positiva nos indicadores (texto, não preenchimento). */
+  --delta-bom: #1D7A4D;
 
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -92,6 +94,7 @@
   --accent-oliva: #C7D62F;
   --accent-oliva-texto: #C7D62F;
   --accent-red: #E05A6E;
+  --delta-bom: #5FCF98;
 
   --shadow-sm: none;
   --shadow-md: none;
