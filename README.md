@@ -18,6 +18,41 @@ A interface muda conforme o perfil: coordenação, professor, monitor, estudante
 
 ---
 
+## Telas
+
+Capturas feitas com os dados de demonstração (`criar_perfis_demo` e `popular_demonstracao`). Todos os nomes de pessoas são fictícios.
+
+**Indicadores do curso (coordenação):** evolução semanal do fórum e do voluntariado.
+
+![Indicadores do curso](docs/capturas/coordenacao-indicadores.png)
+
+<details>
+<summary><strong>Mais telas</strong>: coordenação, professor, estudante, fórum e login</summary>
+
+**Coordenação do curso:** disciplinas do semestre, com as que exigem atenção primeiro.
+
+![Painel da coordenação](docs/capturas/coordenacao-painel.png)
+
+**Página inicial do professor:** disciplinas com dúvidas pendentes e canal com a monitoria.
+
+![Página inicial do professor](docs/capturas/professor-inicio.png)
+
+**Página inicial do estudante**
+
+![Página inicial do estudante](docs/capturas/estudante-inicio.png)
+
+**Tópico do fórum com melhor resposta marcada**
+
+![Tópico do fórum](docs/capturas/forum-topico.png)
+
+**Login**
+
+![Tela de login](docs/capturas/login.png)
+
+</details>
+
+---
+
 ## Tecnologias
 
 **Backend**
