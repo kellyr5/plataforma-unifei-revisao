@@ -347,6 +347,10 @@ export default function PainelCoordenacao() {
             resolvido no backend. Oferecer a troca daria a impressão de que
             uma coordenação pode consultar o curso de outra. */}
         <div className="flex items-center flex-shrink-0" style={{ gap: '8px' }}>
+          <BotaoAcao
+            rotulo="Ver evolução do curso"
+            onClick={() => navigate('/coordenacao/indicadores')}
+          />
           <select
             value={semestre}
             onChange={(e) => setSemestre(e.target.value)}

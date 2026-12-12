@@ -3,6 +3,17 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/);
 versionamento [SemVer](https://semver.org/lang/pt-BR/).
 
+## [Não lançado] - 2026-12-12
+
+### Adicionado
+- Página **Indicadores do curso** (`/coordenacao/indicadores`), para a coordenação: evolução semanal
+  do fórum e do voluntariado, com comparação ao período anterior de mesmo tamanho. Mostra o caminho
+  da dúvida (publicada, respondida, com melhor resposta), a mediana da espera até a primeira
+  resposta, quem dá a primeira resposta (professor, monitor, outro aluno) e o funil de voluntariado
+  dos estudantes do curso. Cada gráfico também pode ser visto como tabela.
+- Endpoint `GET /api/forum/indicadores-coordenacao/?semanas=4|8|12|26`, restrito à coordenação, com
+  testes em `forum/tests_indicadores.py`.
+
 ## [Não lançado] - 2026-10-24
 
 Somente documentação. Nenhuma linha do código da aplicação mudou.
